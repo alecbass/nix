@@ -85,13 +85,8 @@ in
     # Python
     (python315.withPackages (
       ps: with ps; [
-        # Setup pip
-        # pip - pip3.12 uses a C recursion symbol which Python 3.14 has since removed
         ruff
         basedpyright
-
-        # Specific to Oktopi
-        # pytest-language-server
       ]
     ))
     uv
