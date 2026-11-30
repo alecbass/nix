@@ -39,6 +39,25 @@ in
 
     # For Vaultwarden
     DATA_FOLDER = "/home/alec/vw-data";
+
+    BROWSER = "google-chrome-stable";
+
+    # XDG Base Directories
+    XDG_CONFIG_HOME = "$HOME/.config";
+    XDG_DATA_HOME = "$HOME/.local/share";
+    XDG_STATE_HOME = "$HOME/.local/state";
+    XDG_CACHE_HOME = "$HOME/.cache";
+    XDG_SCREENSHOTS_DIR = "$HOME/Pictures/Screenshots";
+
+    # Path modifications - now as a string
+    # PATH = "$HOME/.local/bin:$HO../bin:$PATH";
+
+    # Wayland and Hyprland specific
+    JAVA_AWT_WM_NOREPARENTING = 1;
+    XDG_SESSION_TYPE = "wayland";
+    XDG_CURRENT_DESKTOP = "Hyprland";
+    XDG_SESSION_DESKTOP = "Hyprland";
+
   };
 
   # System packages that only work on NixOS and not on a Darwin flake
