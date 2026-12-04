@@ -15,7 +15,7 @@ in
     ../../modules/desktop
     ../../modules/gaming
     ../../modules/development
-    ../../modules/local-llm
+    # ../../modules/local-llm
   ]
   ++ hardwareConfigurationImports;
 
