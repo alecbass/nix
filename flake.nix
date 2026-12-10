@@ -5,7 +5,7 @@
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      ref = "nixos-unstable";
+      ref = "release-26.11";
       # rev = "5c74423720793ceee7e61dde957d698483ff1e63"; # Temporarily patching over a broken Broadcom module
       # Use ref = "nixos-unstable" when it is fixed
     };
@@ -60,8 +60,11 @@
             modules = [
               baseOsConfig
               ./hosts/default/configuration.nix
-              inputs.stylix.nixosModules.stylix
-              inputs.home-manager.nixosModules.default
+              # inputs.stylix.nixosModules.stylix
+              # inputs.home-manager.nixosModules.default
+              ({ modulesPath, ... }: {
+                imports = [ (modulesPath + "/installer/cd-dvd/installation-cd-minimal.nix") ];
+              })
             ];
           };
 
@@ -95,6 +98,9 @@
               ./hosts/wsl/configuration.nix
               inputs.stylix.nixosModules.stylix
               inputs.home-manager.nixosModules.default
+              ({ modulesPath, ... }: {
+                imports = [ (modulesPath + "/installer/cd-dvd/installation-cd-minimal.nix") ];
+              })
             ];
           };
 

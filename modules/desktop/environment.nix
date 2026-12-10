@@ -74,7 +74,7 @@ in
 
     # Editing
     # gimp-with-plugins
-    libreoffice-qt
+    # libreoffice-qt
 
     # Desktop-specific
     change-wallpaper

@@ -2,7 +2,7 @@
 # your system.  Help is available in the configuration.nix(5) man page
 # and in the NixOS manual (accessible by running ‘nixos-help’).
 
-{ config, ... }:
+{ config, pkgs, ... }:
 let
   # Include the results of the hardware scan.
   hardwareConfigurationImports = [ ./hardware-configuration.nix ];
@@ -28,8 +28,10 @@ in
     configurationLimit = 5;
   };
   boot.loader.efi = { };
+  boot.zfs.forceImportRoot = false;
 
   environment.sessionVariables.LLAMA_SERVER_FLASH_ATTN = "on";
+  environment.systemPackages = [ pkgs.neovim ];
 
   #
   # Hardware
