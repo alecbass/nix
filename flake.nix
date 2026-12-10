@@ -5,7 +5,8 @@
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      ref = "release-26.11";
+      # ref = "release-26.11";
+      rev = "29a5e1be5635775d4cfb42cae519bb45f9e0cdcd";
       # rev = "5c74423720793ceee7e61dde957d698483ff1e63"; # Temporarily patching over a broken Broadcom module
       # Use ref = "nixos-unstable" when it is fixed
     };
