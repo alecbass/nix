@@ -5,9 +5,8 @@
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      # ref = "release-26.11";
-      rev = "29a5e1be5635775d4cfb42cae519bb45f9e0cdcd";
-      # rev = "5c74423720793ceee7e61dde957d698483ff1e63"; # Temporarily patching over a broken Broadcom module
+      ref = "release-26.11";
+      # rev = "29a5e1be5635775d4cfb42cae519bb45f9e0cdcd";
       # Use ref = "nixos-unstable" when it is fixed
     };
     flake-utils.url = "github:numtide/flake-utils";
@@ -61,8 +60,8 @@
             modules = [
               baseOsConfig
               ./hosts/default/configuration.nix
-              # inputs.stylix.nixosModules.stylix
-              # inputs.home-manager.nixosModules.default
+              inputs.stylix.nixosModules.stylix
+              inputs.home-manager.nixosModules.default
               ({ modulesPath, ... }: {
                 imports = [ (modulesPath + "/installer/cd-dvd/installation-cd-minimal.nix") ];
               })
