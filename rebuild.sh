@@ -8,7 +8,14 @@ if [[ $(whoami) != "root" ]]; then
     exit 1
 fi
 
-profile=$1
+mode=${1-"boot"}
+
+if [[ $mode != "boot" && $mode != "switch" ]]; then
+    echo "Usage: rebuild.sh <mode:boot|switch> <profile:default|laptop|wsl>"
+    exit 1
+fi
+
+profile=$2
 profiles=("default" "laptop" "wsl")
 
 if [[ -z "$profile" ]]; then
@@ -34,4 +41,4 @@ fi
 echo "Rebuilding profile: $profile"
 
 # Use submodules for dotfiles
-nixos-rebuild switch --flake ".?submodules=1#${profile}"
+nixos-rebuild "$mode" --flake ".?submodules=1#${profile}"
