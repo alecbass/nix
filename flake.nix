@@ -5,8 +5,8 @@
       type = "github";
       owner = "nixos";
       repo = "nixpkgs";
-      # ref = "release-26.11";
-      rev = "29a5e1be5635775d4cfb42cae519bb45f9e0cdcd";
+      ref = "nixpkgs-unstable";
+      # rev = "29a5e1be5635775d4cfb42cae519bb45f9e0cdcd";
       # Use ref = "nixos-unstable" when it is fixed
     };
     flake-utils.url = "github:numtide/flake-utils";
