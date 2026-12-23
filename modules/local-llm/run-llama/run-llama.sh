@@ -67,12 +67,12 @@ else
       --host 127.0.0.1 \
       --jinja \
       --port 8012 \
-      -ngl 99 \
-      -fa "$flash_attn" \
-      -ub 1024 \
-      -b 1024 \
-      --ctx-size "$context_size" \
-      --gpu-layers "$gpu_layers" \
-      --cache-reuse 256
+      # -ngl 99 \
+      # -fa "$flash_attn" \
+      # -ub 1024 \
+      # -b 1024 \
+      # --ctx-size "$context_size" \
+      # --gpu-layers "$gpu_layers" \
+      # --cache-reuse 256
 fi
 
